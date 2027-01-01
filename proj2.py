@@ -1,1 +1,1 @@
-print("hello friends ! I am learning git and github")go
+print("hello friends ! I am learning git and github")
